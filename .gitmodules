@@ -13,3 +13,6 @@
 [submodule "pp_foreach"]
 	path = pp_foreach
 	url = https://github.com/itsneufox/pp_foreach.git
+[submodule "pp_mysql"]
+	path = pp_mysql
+	url = https://github.com/itsneufox/pp_mysql.git

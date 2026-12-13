@@ -8,6 +8,7 @@ Pawn libraries for open.mp, made with [PawnPlus](https://github.com/IS4Code/Pawn
 | [pp_foreach](https://github.com/itsneufox/pp_foreach) | `foreach` for players, NPCs, vehicles, actors and your own lists | `pp_foreach` |
 | [pp_va](https://github.com/itsneufox/pp_va) | Pass variable arguments on to other functions | `pp_va/includes` |
 | [pp_language](https://github.com/itsneufox/pp_language) | Translations for your server | `pp_language/includes` |
+| [pp_mysql](https://github.com/itsneufox/pp_mysql) | MySQL queries that wait for their result | `pp_mysql` |
 | [pp_unique](https://github.com/itsneufox/pp_unique) | A new number on every include, for names in macros. Needed by pp_hooks | `pp_unique` |
 
 Every library still has its own repository, with its documentation, releases and issues. You can also use just one of them. This repository only links to them.
