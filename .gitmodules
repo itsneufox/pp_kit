@@ -1,0 +1,15 @@
+[submodule "pp_unique"]
+	path = pp_unique
+	url = https://github.com/itsneufox/pp_unique.git
+[submodule "pp_hooks"]
+	path = pp_hooks
+	url = https://github.com/itsneufox/pp_hooks.git
+[submodule "pp_va"]
+	path = pp_va
+	url = https://github.com/itsneufox/pp_va.git
+[submodule "pp_language"]
+	path = pp_language
+	url = https://github.com/itsneufox/pp_language.git
+[submodule "pp_foreach"]
+	path = pp_foreach
+	url = https://github.com/itsneufox/pp_foreach.git
